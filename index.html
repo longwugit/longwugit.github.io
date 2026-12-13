@@ -458,9 +458,6 @@
   .pill:hover::after { width: .9em; margin-left: 4px; opacity: 1; transform: translate(2px, -2px); }
   .pill:active { transform: translateY(0) scale(.95); }
 
-  .plain-list p { margin: 6px 0; color: var(--ink-soft); font-size: .94rem; }
-  .plain-list p b { color: var(--ink); font-weight: 500; }
-
   footer {
     border-top: 1px solid var(--line);
     padding: 22px 28px;
@@ -470,6 +467,7 @@
     margin-top: 32px;
   }
   footer .left { display: flex; gap: 14px; flex: 1; min-width: 0; }
+  footer .right { margin-left: auto; }
   .marquee {
     overflow: hidden;
     max-width: 360px;
@@ -502,8 +500,6 @@
     <a href="#education">Education</a>
     <a href="#work">Experience</a>
     <a href="#opensource">Open Source</a>
-    <a href="#research">Research</a>
-    <a href="#awards">Awards</a>
     <a class="cta" href="https://drive.google.com/file/d/1-M6cDvldHzwrtgmi3-qfGKauthxwfqkP/view?usp=sharing" target="_blank" rel="noopener" title="Open my PDF résumé">
       <span>Résumé</span>
       <span aria-hidden="true">↗</span>
@@ -606,7 +602,7 @@
           <div class="logo logo-wide"><img src="./img/logos/datacanvas.svg" alt="DataCanvas" /></div>
           <div class="body">
             <div class="role">High Performance Computing Engineer</div>
-            <div class="company">DataCanvas ·<br/>Engine and Framework Group, Infrastructure and Platform Center</div>
+            <div class="company">DataCanvas ·<br/>Token Technology Group, Infrastructure and Platform Center</div>
           </div>
         </div>
         <div class="work-item">
@@ -646,37 +642,15 @@
       </div>
 
       <div class="oss-list">
-        <article class="oss-item" data-repo="vllm-project/vllm">
-          <div class="idx">01</div>
-          <div>
-            <h3>
-              vLLM
-              <span class="role-tag">Contributor</span>
-              <span class="stars" aria-label="GitHub stars">
-                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.39 4.84 5.34.78-3.86 3.77.91 5.32L8 12.45l-4.78 2.51.91-5.32L.27 5.87l5.34-.78L8 .25z"/></svg>
-                <span class="star-count">—</span>
-              </span>
-            </h3>
-            <div class="desc-line">A high-throughput, memory-efficient inference and serving engine for LLMs.</div>
-          </div>
-          <div></div>
-          <ul class="pr-list">
-            <li>
-              <span>Batched weight prefetching that yields a <b>>50%</b> per-step latency decrease and <b>~4%</b> lower TTFT.</span>
-              <a class="pill" href="https://github.com/vllm-project/vllm/pull/41474" target="_blank" rel="noopener"><svg class="pill-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/></svg>PR #41474</a>
-            </li>
-          </ul>
-        </article>
-
         <article class="oss-item" data-repo="sgl-project/sglang">
-          <div class="idx">02</div>
+          <div class="idx">01</div>
           <div>
             <h3>
               SGLang
               <span class="role-tag">Contributor</span>
               <span class="stars" aria-label="GitHub stars">
                 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.39 4.84 5.34.78-3.86 3.77.91 5.32L8 12.45l-4.78 2.51.91-5.32L.27 5.87l5.34-.78L8 .25z"/></svg>
-                <span class="star-count">—</span>
+                <span class="star-count">40k</span>
               </span>
             </h3>
             <div class="desc-line">A fast serving framework for large language models and vision language models.</div>
@@ -684,28 +658,54 @@
           <div></div>
           <ul class="pr-list">
             <li>
-              <span>Redesigned the <b>Weight OffloaderV2</b> to support <b>CUDA Graph</b> compilation, delivering <b>>5×</b> token throughputs.</span>
-              <a class="pill" href="https://github.com/sgl-project/sglang/pull/24531" target="_blank" rel="noopener"><svg class="pill-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/></svg>PR #24531</a>
+              <span>Helped improve <b>DFlash</b> and support CUDA Graph replay when <b>DP Attention</b> is enabled.</span>
+              <a class="pill" href="https://github.com/sgl-project/sglang/pull/51458" target="_blank" rel="noopener"><svg class="pill-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/></svg>PR #51458</a>
             </li>
           </ul>
         </article>
 
-        <article class="oss-item" data-repo="xiaobao520123/openxmla">
+        <article class="oss-item" data-repo="kvcache-ai/kvcache-blog">
+          <div class="idx">02</div>
+          <div>
+            <h3>
+              KV Cache Size Calculator
+              <span class="role-tag">Contributor</span>
+              <span class="stars" aria-label="GitHub stars">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.39 4.84 5.34.78-3.86 3.77.91 5.32L8 12.45l-4.78 2.51.91-5.32L.27 5.87l5.34-.78L8 .25z"/></svg>
+                <span class="star-count">32</span>
+              </span>
+            </h3>
+            <div class="desc-line">Technical blog and KV cache size calculator tools by KVCache.ai.</div>
+          </div>
+          <div></div>
+          <ul class="pr-list">
+            <li>
+              <span>Calculate size of <b>KV Cache</b> for <b>GLM-5.3-Flash</b> (KDA + DSA/MLA hybrid architecture).</span>
+              <a class="pill" href="https://github.com/kvcache-ai/kvcache-blog/pull/43" target="_blank" rel="noopener"><svg class="pill-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/></svg>PR #43</a>
+            </li>
+          </ul>
+        </article>
+
+        <article class="oss-item" data-repo="ai-dynamo/dynamo">
           <div class="idx">03</div>
           <div>
             <h3>
-              OpenXMLA
-              <span class="role-tag">Author</span>
+              NVIDIA Dynamo
+              <span class="role-tag">Contributor</span>
               <span class="stars" aria-label="GitHub stars">
                 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.39 4.84 5.34.78-3.86 3.77.91 5.32L8 12.45l-4.78 2.51.91-5.32L.27 5.87l5.34-.78L8 .25z"/></svg>
-                <span class="star-count">—</span>
+                <span class="star-count">8.7k</span>
               </span>
             </h3>
-            <div class="desc-line">High performance data analysis service from an <b>OLAP Cube</b>.</div>
+            <div class="desc-line">A datacenter-scale distributed inference serving framework.</div>
           </div>
-          <div class="links">
-            <a class="pill" href="https://github.com/xiaobao520123/openxmla" target="_blank" rel="noopener"><svg class="pill-ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>Code</a>
-          </div>
+          <div></div>
+          <ul class="pr-list">
+            <li>
+              <span>Fixed buggy tokenization when there are <b>control tokens</b> on prompts and reasoning content.</span>
+              <a class="pill" href="https://github.com/ai-dynamo/frontend-crates/pull/674" target="_blank" rel="noopener"><svg class="pill-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/></svg>PR #674</a>
+            </li>
+          </ul>
         </article>
 
         <article class="oss-item" data-repo="xiaobao520123/MiniVT_x64">
@@ -716,7 +716,7 @@
               <span class="role-tag">Author</span>
               <span class="stars" aria-label="GitHub stars">
                 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.39 4.84 5.34.78-3.86 3.77.91 5.32L8 12.45l-4.78 2.51.91-5.32L.27 5.87l5.34-.78L8 .25z"/></svg>
-                <span class="star-count">—</span>
+                <span class="star-count">30</span>
               </span>
             </h3>
             <div class="desc-line">A simple showcase of Intel CPU&rsquo;s virtualization technology <b>VT-x</b> on the Windows platform.</div>
@@ -734,7 +734,7 @@
               <span class="role-tag">Author</span>
               <span class="stars" aria-label="GitHub stars">
                 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.39 4.84 5.34.78-3.86 3.77.91 5.32L8 12.45l-4.78 2.51.91-5.32L.27 5.87l5.34-.78L8 .25z"/></svg>
-                <span class="star-count">—</span>
+                <span class="star-count">2</span>
               </span>
             </h3>
             <div class="desc-line">Enables <b>OpenClaw</b> to read and learn from user activity on the OS to deliver more <b>personalized</b> answers.</div>
@@ -745,33 +745,13 @@
         </article>
       </div>
     </section>
-
-    <section id="research">
-      <div class="sec-head">
-        <h2>Research</h2>
-        <p class="desc">A selection of recent work.</p>
-      </div>
-    </section>
-
-    <section id="awards" class="plain-list">
-      <div class="sec-head"><h2>Honors &amp; awards</h2></div>
-      <p><b>Awards:</b> <b>The First Prize</b> of National Contest at the 9th China Software Cup (2021).</p>
-    </section>
   </main>
 </div>
 
 <footer class="mono">
-  <div class="left">
-    <div class="marquee" aria-label="motto">
-      <div class="marquee-track">
-        <span>Computer Science is an art.</span>
-        <span>Computer Science is an art.</span>
-        <span>Computer Science is an art.</span>
-        <span>Computer Science is an art.</span>
-      </div>
-    </div>
+  <div class="right">
+    <div>last update 2026.12.13</div>
   </div>
-  <div>last update 2026.07.29</div>
 </footer>
 
 <script>
@@ -805,11 +785,9 @@
         if (d && typeof d.stargazers_count === "number") {
           out.textContent = formatStars(d.stargazers_count);
           try { localStorage.setItem(key, JSON.stringify({ n: d.stargazers_count, t: Date.now() })); } catch {}
-        } else if (!cached) {
-          out.textContent = "—";
         }
       })
-      .catch(() => { if (!cached) out.textContent = "—"; });
+      .catch(() => {});
   });
 
   const io = new IntersectionObserver((entries) => {
